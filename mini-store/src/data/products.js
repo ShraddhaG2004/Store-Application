@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: "iPhone 14",
+    price: 80000,
+    category: "Mobile",
+    description: "Latest Apple smartphone",
+    image: "/images/iphone.jpg",
+  },
+  {
+    id: 2,
+    name: "Samsung Galaxy",
+    price: 60000,
+    category: "Mobile",
+    description: "Android flagship phone",
+    image: "/images/samsung.jpg",
+  },
+  {
+    id: 3,
+    name: "Nike Shoes",
+    price: 4000,
+    category: "Footwear",
+    description: "Comfortable running shoes",
+    image: "/images/nike.jpg",
+  },
+  {
+    id: 4,
+    name: "Puma Shoes",
+    price: 3500,
+    category: "Footwear",
+    description: "Stylish sports shoes",
+    image: "/images/puma.jpg",
+  },
+  {
+    id: 5,
+    name: "T-Shirt",
+    price: 800,
+    category: "Clothing",
+    description: "Cotton casual t-shirt",
+    image: "/images/tshirt.jpg",
+  },
+  {
+    id: 6,
+    name: "Jeans",
+    price: 1500,
+    category: "Clothing",
+    description: "Slim fit denim jeans",
+    image: "/images/jeans.jpg",
+  },
+  {
+    id: 7,
+    name: "Watch",
+    price: 2500,
+    category: "Accessories",
+    description: "Smart wrist watch",
+    image: "/images/watch.jpg",
+  },
+  {
+    id: 8,
+    name: "Backpack",
+    price: 1200,
+    category: "Accessories",
+    description: "Travel backpack",
+    image: "/images/backpack.jpg",
+  },
+];
+
+export default products;
